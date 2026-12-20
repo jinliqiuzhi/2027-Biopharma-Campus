@@ -1,8 +1,8 @@
 # 2027 生物医药校招岗位清单（每日更新）
 
-最近 30 天企业官网新发布的生物医药方向的校招岗位，共 65 个，每天自动更新。
+最近 30 天企业官网新发布的生物医药方向的校招岗位，共 64 个，每天自动更新。
 
-最近更新：2026-12-19（北京时间）
+最近更新：2026-12-20（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_biopharma_campus)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -53,7 +53,7 @@
 - [药理毒理研究员](#药理毒理研究员)（14）
 - [药物分析](#药物分析)（11）
 - [医药研发](#医药研发)（9）
-- [药物合成](#药物合成)（8）
+- [药物合成](#药物合成)（7）
 - [生物学研究人员](#生物学研究人员)（7）
 - [药品注册](#药品注册)（3）
 - [制剂研发](#制剂研发)（3）
@@ -120,7 +120,6 @@
 | 齐鲁晟华制药 | 合成工艺开发岗（济南研发中心）(J11205) | 济南 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1198436.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_biopharma_campus&utm_content=%E8%8D%AF%E7%89%A9%E5%90%88%E6%88%90) |
 | 苑东生物 | 药化技术经理(J10816) | 上海 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1179316.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_biopharma_campus&utm_content=%E8%8D%AF%E7%89%A9%E5%90%88%E6%88%90) |
 | 西南化工研究设计院 | 研发助理（有机合成） | 成都 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1167307.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_biopharma_campus&utm_content=%E8%8D%AF%E7%89%A9%E5%90%88%E6%88%90) |
-| 药明康德 | 2027届-有机工艺高级研究员-天津(J25483) | 天津 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161387.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_biopharma_campus&utm_content=%E8%8D%AF%E7%89%A9%E5%90%88%E6%88%90) |
 
 ## 生物学研究人员
 
