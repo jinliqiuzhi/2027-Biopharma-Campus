@@ -1,7 +1,264 @@
 {
-  "updated": "2026-12-22",
-  "from": "2026-11-23",
+  "updated": "2026-12-23",
+  "from": "2026-11-24",
   "jobs": [
+    {
+      "id": 1221407,
+      "title": "创新药药化研究(J13347)",
+      "company": "上海实业控股",
+      "brand": "上海实业控股",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://siic.zhiye.com/campus/detail?jobAdId=3c162990-971a-4bd1-a4e0-fc0c9e7d7b84",
+      "status": "open",
+      "cities": [
+        "常州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "常州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "医药研发",
+      "education_min": "phd",
+      "years_min": null,
+      "years_max": null,
+      "industries": [],
+      "majors": [
+        "药物化学"
+      ],
+      "graduation_requirement": "应届毕业生",
+      "major_requirement": "药物化学、有机化学等相关专业，博士研究生学历。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "小分子药物化学基础",
+        "先导化合物发现与优化",
+        "构效关系分析",
+        "合成路线设计",
+        "成药性优化策略",
+        "常用药物化学设计方法",
+        "ADME / PK",
+        "分子优化判断",
+        "英文文献阅读",
+        "专利检索",
+        "竞品分析",
+        "信息整合能力",
+        "项目调研",
+        "技术分析"
+      ],
+      "posted_at": "2026-12-22T17:00:07.690850",
+      "first_seen_at": "2026-12-22T22:18:37.689719",
+      "last_seen_at": "2026-12-22T22:20:00.333119"
+    },
+    {
+      "id": 1221350,
+      "title": "创新药药化研究(J13347)",
+      "company": "上海实业环境",
+      "brand": "上海实业环境",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1ntqFW1h4bUt2vxCvt3sst5Q.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://siic.zhiye.com/campus/detail?jobAdId=3c162990-971a-4bd1-a4e0-fc0c9e7d7b84",
+      "status": "open",
+      "cities": [
+        "常州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "常州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药物合成",
+      "education_min": "phd",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "药物化学"
+      ],
+      "graduation_requirement": "应届毕业生",
+      "major_requirement": "药物化学、有机化学等相关专业，博士研究生学历。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 15000,
+      "salary_max": 25000,
+      "skills": [
+        "小分子药物化学基础",
+        "先导化合物发现与优化",
+        "构效关系分析",
+        "合成路线设计",
+        "成药性优化策略",
+        "常用药物化学设计方法",
+        "分子优化判断",
+        "英文文献阅读",
+        "专利检索",
+        "竞品分析",
+        "信息整合能力",
+        "项目调研",
+        "技术分析"
+      ],
+      "posted_at": "2026-12-22T17:00:07.690850",
+      "first_seen_at": "2026-12-22T22:00:31.361344",
+      "last_seen_at": "2026-12-22T22:01:39.682570"
+    },
+    {
+      "id": 1221400,
+      "title": "创新药药化研究(J13347)",
+      "company": "上海医药",
+      "brand": "上海医药",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/22RzU723hFKQ4bgARP2LldBT.png",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://sph.zhiye.com/campus/detail?jobAdId=a52e8c98-8d57-4b02-9b0c-a91ab5609fd8",
+      "status": "open",
+      "cities": [
+        "常州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "常州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药物合成",
+      "education_min": "phd",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "药物化学"
+      ],
+      "graduation_requirement": "应届毕业生",
+      "major_requirement": "药物化学、有机化学等相关专业，博士研究生学历。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "小分子药物化学基础",
+        "先导化合物发现与优化",
+        "构效关系分析",
+        "合成路线设计",
+        "成药性优化策略",
+        "常用药物化学设计方法",
+        "分子优化判断",
+        "英文文献阅读",
+        "专利检索",
+        "竞品分析",
+        "信息整合能力"
+      ],
+      "posted_at": "2026-12-22T09:46:59",
+      "first_seen_at": "2026-12-22T22:14:29.431630",
+      "last_seen_at": "2026-12-22T22:15:29.494653"
+    },
+    {
+      "id": 1220226,
+      "title": "体外药理/生物分析实验科学家",
+      "company": "恒瑞医药",
+      "brand": "恒瑞医药",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3aFZyj3wuHLD2Iz7el16BuVp.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/hengrui/145997#/job/a045535e-e9da-451e-95f1-ba45f28bfb45",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药理毒理研究员",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "医学",
+        "生物医药数据科学"
+      ],
+      "graduation_requirement": "学历与专业背景。 细胞生物学、药理学、免疫学或其他生物医药相关专业；应届博士或优秀应届硕士亦可考虑。",
+      "major_requirement": "细胞生物学、药理学、免疫学或其他生物医药相关专业；应届博士或优秀应届硕士亦可考虑。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "FACS",
+        "HTRF",
+        "ELISA",
+        "qPCR",
+        "Western blot",
+        "细胞系构建",
+        "FlowJo",
+        "GraphPad Prism",
+        "数据处理与分析",
+        "英文文献阅读能力"
+      ],
+      "posted_at": "2026-12-22T07:27:13",
+      "first_seen_at": "2026-12-22T19:36:51.388269",
+      "last_seen_at": "2026-12-22T19:39:07.350026"
+    },
     {
       "id": 1216702,
       "title": "病毒上游研发工程师（2027届 苏州）(J12262)",
@@ -63,14 +320,14 @@
       ],
       "posted_at": "2026-12-18T12:08:37",
       "first_seen_at": "2026-12-18T22:06:20.615833",
-      "last_seen_at": "2026-12-21T22:06:38.311704"
+      "last_seen_at": "2026-12-22T22:05:31.189086"
     },
     {
       "id": 1215495,
       "title": "质量管理员",
       "company": "国药控股股份有限公司",
       "brand": "国药控股",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Gx7m156vc7Jok4I1cuzXC.png",
       "company_tags": [
         "soe",
         "listed"
@@ -120,14 +377,14 @@
       ],
       "posted_at": "2026-12-18T08:19:25",
       "first_seen_at": "2026-12-18T19:24:40.495434",
-      "last_seen_at": "2026-12-21T19:25:26.327494"
+      "last_seen_at": "2026-12-22T19:25:27.102153"
     },
     {
       "id": 1215412,
       "title": "质量管理员",
       "company": "国药控股股份有限公司",
       "brand": "国药控股",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Gx7m156vc7Jok4I1cuzXC.png",
       "company_tags": [
         "soe",
         "listed"
@@ -177,7 +434,7 @@
       ],
       "posted_at": "2026-12-18T08:19:25",
       "first_seen_at": "2026-12-18T19:22:16.118167",
-      "last_seen_at": "2026-12-21T19:22:13.979718"
+      "last_seen_at": "2026-12-22T19:22:15.872487"
     },
     {
       "id": 1216703,
@@ -239,7 +496,7 @@
       ],
       "posted_at": "2026-12-18T06:28:00",
       "first_seen_at": "2026-12-18T22:06:20.615833",
-      "last_seen_at": "2026-12-21T22:06:38.311704"
+      "last_seen_at": "2026-12-22T22:05:31.189086"
     },
     {
       "id": 1216746,
@@ -298,7 +555,7 @@
       ],
       "posted_at": "2026-12-18T05:34:11",
       "first_seen_at": "2026-12-18T22:18:38.801441",
-      "last_seen_at": "2026-12-21T22:16:26.753456"
+      "last_seen_at": "2026-12-22T22:14:46.378918"
     },
     {
       "id": 1214911,
@@ -354,14 +611,14 @@
       ],
       "posted_at": "2026-12-17T09:25:49",
       "first_seen_at": "2026-12-17T21:56:28.550851",
-      "last_seen_at": "2026-12-21T22:08:44.710659"
+      "last_seen_at": "2026-12-22T22:08:37.472985"
     },
     {
       "id": 1213610,
       "title": "免疫学研究员（2027届）",
       "company": "睿智医药",
       "brand": "睿智医药",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1hEMuI2CXfJl1VkkcR3P5YPP.svg",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2CS01e4jkJ38N1Pt6r6J0Q.png",
       "company_tags": [
         "listed"
       ],
@@ -415,7 +672,7 @@
       ],
       "posted_at": "2026-12-17T07:40:57",
       "first_seen_at": "2026-12-17T19:20:31.445306",
-      "last_seen_at": "2026-12-21T19:21:14.343856"
+      "last_seen_at": "2026-12-22T19:49:11.792850"
     },
     {
       "id": 1213670,
@@ -476,7 +733,7 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T19:23:27.320753",
-      "last_seen_at": "2026-12-21T19:25:26.327494"
+      "last_seen_at": "2026-12-22T19:25:27.102153"
     },
     {
       "id": 1213628,
@@ -537,14 +794,14 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T19:21:03.482179",
-      "last_seen_at": "2026-12-21T19:22:13.979718"
+      "last_seen_at": "2026-12-22T19:22:15.872487"
     },
     {
       "id": 1209522,
       "title": "27校招-研发体系专员",
       "company": "特宝生物",
       "brand": "特宝生物",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Bn1pN387K3GF32F124lIr.png",
       "company_tags": [
         "listed"
       ],
@@ -599,14 +856,14 @@
       ],
       "posted_at": "2026-12-15T08:35:26",
       "first_seen_at": "2026-12-15T19:41:18.145124",
-      "last_seen_at": "2026-12-21T19:25:07.904450"
+      "last_seen_at": "2026-12-22T19:53:02.935566"
     },
     {
       "id": 1209523,
       "title": "27校招-药品注册专员",
       "company": "特宝生物",
       "brand": "特宝生物",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Bn1pN387K3GF32F124lIr.png",
       "company_tags": [
         "listed"
       ],
@@ -659,14 +916,14 @@
       ],
       "posted_at": "2026-12-15T08:34:47",
       "first_seen_at": "2026-12-15T19:41:18.145124",
-      "last_seen_at": "2026-12-21T19:25:07.904450"
+      "last_seen_at": "2026-12-22T19:53:02.935566"
     },
     {
       "id": 1209524,
       "title": "27校招-药学研究工程师",
       "company": "特宝生物",
       "brand": "特宝生物",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Bn1pN387K3GF32F124lIr.png",
       "company_tags": [
         "listed"
       ],
@@ -721,14 +978,14 @@
       ],
       "posted_at": "2026-12-15T08:19:23",
       "first_seen_at": "2026-12-15T19:41:18.145124",
-      "last_seen_at": "2026-12-21T19:25:07.904450"
+      "last_seen_at": "2026-12-22T19:53:02.935566"
     },
     {
       "id": 1209528,
       "title": "27校招-技术开发专员",
       "company": "特宝生物",
       "brand": "特宝生物",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Bn1pN387K3GF32F124lIr.png",
       "company_tags": [
         "listed"
       ],
@@ -782,14 +1039,14 @@
       ],
       "posted_at": "2026-12-15T07:46:56",
       "first_seen_at": "2026-12-15T19:41:18.145124",
-      "last_seen_at": "2026-12-21T19:25:07.904450"
+      "last_seen_at": "2026-12-22T19:53:02.935566"
     },
     {
       "id": 1209535,
       "title": "27校招-药学研究专员",
       "company": "特宝生物",
       "brand": "特宝生物",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Bn1pN387K3GF32F124lIr.png",
       "company_tags": [
         "listed"
       ],
@@ -842,7 +1099,7 @@
       ],
       "posted_at": "2026-12-15T06:47:49",
       "first_seen_at": "2026-12-15T19:41:18.145124",
-      "last_seen_at": "2026-12-21T19:25:07.904450"
+      "last_seen_at": "2026-12-22T19:53:02.935566"
     },
     {
       "id": 1209417,
@@ -901,7 +1158,7 @@
       ],
       "posted_at": "2026-12-15T06:19:56",
       "first_seen_at": "2026-12-15T19:31:15.092123",
-      "last_seen_at": "2026-12-21T19:27:05.756797"
+      "last_seen_at": "2026-12-22T19:27:06.077505"
     },
     {
       "id": 1209089,
@@ -958,7 +1215,7 @@
       ],
       "posted_at": "2026-12-15T06:19:56",
       "first_seen_at": "2026-12-15T19:23:20.993314",
-      "last_seen_at": "2026-12-21T19:22:13.979718"
+      "last_seen_at": "2026-12-22T19:22:15.872487"
     },
     {
       "id": 1210256,
@@ -1029,7 +1286,7 @@
       ],
       "posted_at": "2026-12-15T06:17:29",
       "first_seen_at": "2026-12-15T20:52:22.508033",
-      "last_seen_at": "2026-12-21T20:52:17.529123"
+      "last_seen_at": "2026-12-22T20:46:20.965492"
     },
     {
       "id": 1209372,
@@ -1093,7 +1350,7 @@
       ],
       "posted_at": "2026-12-15T06:08:45",
       "first_seen_at": "2026-12-15T19:25:50.817746",
-      "last_seen_at": "2026-12-21T19:25:26.327494"
+      "last_seen_at": "2026-12-22T19:25:27.102153"
     },
     {
       "id": 1209090,
@@ -1156,7 +1413,7 @@
       ],
       "posted_at": "2026-12-15T06:08:45",
       "first_seen_at": "2026-12-15T19:23:20.993314",
-      "last_seen_at": "2026-12-21T19:22:13.979718"
+      "last_seen_at": "2026-12-22T19:22:15.872487"
     },
     {
       "id": 1209374,
@@ -1214,7 +1471,7 @@
       ],
       "posted_at": "2026-12-15T03:37:18",
       "first_seen_at": "2026-12-15T19:25:50.817746",
-      "last_seen_at": "2026-12-21T19:25:26.327494"
+      "last_seen_at": "2026-12-22T19:25:27.102153"
     },
     {
       "id": 1208445,
@@ -1282,14 +1539,14 @@
       ],
       "posted_at": "2026-12-14T02:15:11",
       "first_seen_at": "2026-12-14T22:34:20.510708",
-      "last_seen_at": "2026-12-21T22:30:22.993222"
+      "last_seen_at": "2026-12-22T22:28:21.655649"
     },
     {
       "id": 1203776,
       "title": "药代研究员(J10821)",
       "company": "苑东生物",
       "brand": "苑东生物",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/mvt2l2myc7f1Lko8l44xUMP.png",
       "company_tags": [
         "listed"
       ],
@@ -1344,7 +1601,7 @@
       ],
       "posted_at": "2026-12-11T07:52:37",
       "first_seen_at": "2026-12-11T17:12:57.366741",
-      "last_seen_at": "2026-12-21T20:52:54.630283"
+      "last_seen_at": "2026-12-22T21:06:59.395837"
     },
     {
       "id": 1203429,
@@ -1415,14 +1672,14 @@
       ],
       "posted_at": "2026-12-11T02:39:49",
       "first_seen_at": "2026-12-11T07:25:02.182922",
-      "last_seen_at": "2026-12-21T22:16:26.753456"
+      "last_seen_at": "2026-12-22T22:14:46.378918"
     },
     {
       "id": 1205606,
       "title": "药理药效科学家（博士）(J17200)",
       "company": "翰森制药",
       "brand": "翰森制药",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4bKPNI2GGGXH14vy9u4rjW5S.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/uaS0k4kkvoRAOAiL31avmk.png",
       "company_tags": [
         "listed"
       ],
@@ -1481,14 +1738,14 @@
       ],
       "posted_at": "2026-12-10T06:07:27",
       "first_seen_at": "2026-12-11T22:09:56.394031",
-      "last_seen_at": "2026-12-21T21:24:22.397477"
+      "last_seen_at": "2026-12-22T21:26:22.743217"
     },
     {
       "id": 1205607,
       "title": "药理药效科学家（硕士）(J17198)",
       "company": "翰森制药",
       "brand": "翰森制药",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4bKPNI2GGGXH14vy9u4rjW5S.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/uaS0k4kkvoRAOAiL31avmk.png",
       "company_tags": [
         "listed"
       ],
@@ -1549,14 +1806,14 @@
       ],
       "posted_at": "2026-12-10T05:54:09",
       "first_seen_at": "2026-12-11T22:09:56.394031",
-      "last_seen_at": "2026-12-21T21:24:22.397477"
+      "last_seen_at": "2026-12-22T21:26:22.743217"
     },
     {
       "id": 1200651,
       "title": "2027北京市重点实验室科研岗（编内）",
       "company": "首都医科大学附属北京安定医院",
       "brand": "首都医科大学附属北京安定医院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3wn3wh4zquL73Ga08W1PQaSQ.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4gvx4V4ah6l81MQFVt3gWPiW.jpg",
       "company_tags": [],
       "url": "https://bjad.zhiye.com/social/detail?jobAdId=ce9a2458-b1c7-4329-860d-597db6cf12cd",
       "status": "open",
@@ -1605,14 +1862,14 @@
       ],
       "posted_at": "2026-12-09T05:47:41",
       "first_seen_at": "2026-12-09T20:52:41.377991",
-      "last_seen_at": "2026-12-21T20:07:00.722698"
+      "last_seen_at": "2026-12-22T20:22:54.709747"
     },
     {
       "id": 1197588,
       "title": "理化分析工程师（硕士）(J17178)",
       "company": "翰森制药",
       "brand": "翰森制药",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4bKPNI2GGGXH14vy9u4rjW5S.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/uaS0k4kkvoRAOAiL31avmk.png",
       "company_tags": [
         "listed"
       ],
@@ -1660,14 +1917,14 @@
       ],
       "posted_at": "2026-12-08T09:01:56",
       "first_seen_at": "2026-12-08T20:07:50.971711",
-      "last_seen_at": "2026-12-21T21:24:22.397477"
+      "last_seen_at": "2026-12-22T21:26:22.743217"
     },
     {
       "id": 1200220,
       "title": "In vivo神经药理研究员（2027届）",
       "company": "睿智医药",
       "brand": "睿智医药",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1hEMuI2CXfJl1VkkcR3P5YPP.svg",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2CS01e4jkJ38N1Pt6r6J0Q.png",
       "company_tags": [
         "listed"
       ],
@@ -1723,14 +1980,14 @@
       ],
       "posted_at": "2026-12-08T07:01:39",
       "first_seen_at": "2026-12-09T20:26:44.752324",
-      "last_seen_at": "2026-12-21T19:21:14.343856"
+      "last_seen_at": "2026-12-22T19:49:11.792850"
     },
     {
       "id": 1200221,
       "title": "动物药理毒理实验员（2027届）",
       "company": "睿智医药",
       "brand": "睿智医药",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1hEMuI2CXfJl1VkkcR3P5YPP.svg",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2CS01e4jkJ38N1Pt6r6J0Q.png",
       "company_tags": [
         "listed"
       ],
@@ -1788,14 +2045,14 @@
       ],
       "posted_at": "2026-12-08T06:46:51",
       "first_seen_at": "2026-12-09T20:26:44.752324",
-      "last_seen_at": "2026-12-21T19:21:14.343856"
+      "last_seen_at": "2026-12-22T19:49:11.792850"
     },
     {
       "id": 1197048,
       "title": "2027届-博士-核磁分析员-大分子药物-宁波",
       "company": "康龙化成（宁波）科技发展有限公司",
       "brand": "康龙化成科技发展",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Il6WO2zTKaf4lkRda1VxNLe.webp",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3TSwl9ByUUa3VHFjr31EYi6.png",
       "company_tags": [
         "listed"
       ],
@@ -1851,14 +2108,14 @@
       ],
       "posted_at": "2026-12-07T03:37:33",
       "first_seen_at": "2026-12-08T19:30:03.202904",
-      "last_seen_at": "2026-12-21T20:23:16.617683"
+      "last_seen_at": "2026-12-22T20:17:52.920829"
     },
     {
       "id": 1193971,
       "title": "大分子CADD科学家-应届博士(J17137)",
       "company": "翰森制药",
       "brand": "翰森制药",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4bKPNI2GGGXH14vy9u4rjW5S.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/uaS0k4kkvoRAOAiL31avmk.png",
       "company_tags": [
         "listed"
       ],
@@ -1924,7 +2181,7 @@
       ],
       "posted_at": "2026-12-05T05:46:42",
       "first_seen_at": "2026-12-05T20:49:10.585818",
-      "last_seen_at": "2026-12-21T21:24:22.397477"
+      "last_seen_at": "2026-12-22T21:26:22.743217"
     },
     {
       "id": 1194074,
@@ -1985,14 +2242,14 @@
       ],
       "posted_at": "2026-12-05T05:27:22",
       "first_seen_at": "2026-12-06T20:05:01.329837",
-      "last_seen_at": "2026-12-21T22:30:22.993222"
+      "last_seen_at": "2026-12-22T22:28:21.655649"
     },
     {
       "id": 1193208,
       "title": "27合成博-CQ",
       "company": "康龙化成（重庆）新药技术有限公司",
       "brand": "康龙化成新药技术",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Il6WO2zTKaf4lkRda1VxNLe.webp",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3TSwl9ByUUa3VHFjr31EYi6.png",
       "company_tags": [
         "listed"
       ],
@@ -2045,14 +2302,14 @@
       ],
       "posted_at": "2026-12-04T02:20:27",
       "first_seen_at": "2026-12-04T20:58:45.166020",
-      "last_seen_at": "2026-12-21T20:23:16.617683"
+      "last_seen_at": "2026-12-22T20:17:52.920829"
     },
     {
       "id": 1189085,
       "title": "2027届-本科-制剂分析研究员-宁波安评",
       "company": "康龙化成（宁波）药物开发有限公司",
       "brand": "康龙化成药物开发",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Il6WO2zTKaf4lkRda1VxNLe.webp",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3TSwl9ByUUa3VHFjr31EYi6.png",
       "company_tags": [
         "listed"
       ],
@@ -2102,14 +2359,14 @@
       ],
       "posted_at": "2026-12-03T02:51:19",
       "first_seen_at": "2026-12-03T18:04:33.652295",
-      "last_seen_at": "2026-12-21T20:23:16.617683"
+      "last_seen_at": "2026-12-22T20:17:52.920829"
     },
     {
       "id": 1189087,
       "title": "2027届-本科-实验室支持-宁波安评",
       "company": "康龙化成（宁波）药物开发有限公司",
       "brand": "康龙化成药物开发",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Il6WO2zTKaf4lkRda1VxNLe.webp",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3TSwl9ByUUa3VHFjr31EYi6.png",
       "company_tags": [
         "listed"
       ],
@@ -2159,14 +2416,14 @@
       ],
       "posted_at": "2026-12-03T02:49:29",
       "first_seen_at": "2026-12-03T18:04:33.652295",
-      "last_seen_at": "2026-12-21T20:23:16.617683"
+      "last_seen_at": "2026-12-22T20:17:52.920829"
     },
     {
       "id": 1189099,
       "title": "2027届-本科-报告撰写员-宁波安评",
       "company": "康龙化成（宁波）药物开发有限公司",
       "brand": "康龙化成药物开发",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Il6WO2zTKaf4lkRda1VxNLe.webp",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3TSwl9ByUUa3VHFjr31EYi6.png",
       "company_tags": [
         "listed"
       ],
@@ -2214,14 +2471,14 @@
       ],
       "posted_at": "2026-12-03T02:47:55",
       "first_seen_at": "2026-12-03T18:04:33.652295",
-      "last_seen_at": "2026-12-21T20:23:16.617683"
+      "last_seen_at": "2026-12-22T20:17:52.920829"
     },
     {
       "id": 1192782,
       "title": "2027届-助理研究员-分析部(J10542)",
       "company": "科济药业",
       "brand": "科济药业",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3II9V52YDHJn2Osi173VjWAB.png",
       "company_tags": [
         "listed"
       ],
@@ -2272,7 +2529,7 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-04T20:27:50.424392",
-      "last_seen_at": "2026-12-21T19:59:42.228098"
+      "last_seen_at": "2026-12-22T19:12:24.243896"
     },
     {
       "id": 1188094,
@@ -2322,14 +2579,14 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1189380,
       "title": "【校招】项目探索科学家 - 2027-2(J17113)",
       "company": "翰森制药",
       "brand": "翰森制药",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4bKPNI2GGGXH14vy9u4rjW5S.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/uaS0k4kkvoRAOAiL31avmk.png",
       "company_tags": [
         "listed"
       ],
@@ -2379,14 +2636,14 @@
       ],
       "posted_at": "2026-12-02T13:31:43",
       "first_seen_at": "2026-12-03T18:13:19.735495",
-      "last_seen_at": "2026-12-21T21:24:22.397477"
+      "last_seen_at": "2026-12-22T21:26:22.743217"
     },
     {
       "id": 1198436,
       "title": "合成工艺开发岗（济南研发中心）(J11205)",
       "company": "齐鲁晟华制药有限公司",
       "brand": "齐鲁晟华制药",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2yrwzTboSuX1dnzjMpWmJK.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1kvQ4Y1LIcP24hl5NP2PQfhc.png",
       "company_tags": [],
       "url": "https://qilu-pharma.zhiye.com/social/detail?jobAdId=96dfe33c-826f-444b-a35d-2c4ddc201cc8",
       "status": "open",
@@ -2435,7 +2692,7 @@
       ],
       "posted_at": "2026-12-02T03:31:37",
       "first_seen_at": "2026-12-08T20:53:43.951231",
-      "last_seen_at": "2026-12-21T22:08:47.687129"
+      "last_seen_at": "2026-12-22T22:08:41.116856"
     },
     {
       "id": 1186292,
@@ -2495,7 +2752,7 @@
       ],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T16:42:16.351321",
-      "last_seen_at": "2026-12-21T19:27:58.392260"
+      "last_seen_at": "2026-12-22T19:27:41.881176"
     },
     {
       "id": 1185706,
@@ -2556,7 +2813,7 @@
       ],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-21T19:19:40.928312"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1184511,
@@ -2617,7 +2874,7 @@
       ],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T16:10:21.984254",
-      "last_seen_at": "2026-12-21T19:07:11.216231"
+      "last_seen_at": "2026-12-22T19:07:50.548052"
     },
     {
       "id": 1193257,
@@ -2666,14 +2923,14 @@
       "skills": [],
       "posted_at": "2026-11-30T16:58:14",
       "first_seen_at": "2026-12-04T21:07:48.874994",
-      "last_seen_at": "2026-12-21T21:02:24.870978"
+      "last_seen_at": "2026-12-22T20:30:56.961445"
     },
     {
       "id": 1192786,
       "title": "2027届-助理研究员Ⅱ-工艺Ⅱ部(J10537)",
       "company": "科济药业",
       "brand": "科济药业",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3II9V52YDHJn2Osi173VjWAB.png",
       "company_tags": [
         "listed"
       ],
@@ -2724,14 +2981,14 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-04T20:27:50.424392",
-      "last_seen_at": "2026-12-21T19:59:42.228098"
+      "last_seen_at": "2026-12-22T19:12:24.243896"
     },
     {
       "id": 1192784,
       "title": "2027届-QC助理工程师-质量控制部(J10538)",
       "company": "科济药业",
       "brand": "科济药业",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3II9V52YDHJn2Osi173VjWAB.png",
       "company_tags": [
         "listed"
       ],
@@ -2782,7 +3039,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-04T20:27:50.424392",
-      "last_seen_at": "2026-12-21T19:59:42.228098"
+      "last_seen_at": "2026-12-22T19:12:24.243896"
     },
     {
       "id": 1183427,
@@ -2840,7 +3097,7 @@
       ],
       "posted_at": "2026-11-30T14:02:47",
       "first_seen_at": "2026-11-30T22:08:30.558786",
-      "last_seen_at": "2026-12-21T20:48:22.386067"
+      "last_seen_at": "2026-12-22T21:02:24.510601"
     },
     {
       "id": 1183252,
@@ -2911,7 +3168,7 @@
       ],
       "posted_at": "2026-11-30T09:00:25",
       "first_seen_at": "2026-11-30T21:43:35.647045",
-      "last_seen_at": "2026-12-21T21:04:22.032698"
+      "last_seen_at": "2026-12-22T20:56:55.431627"
     },
     {
       "id": 1183251,
@@ -2974,14 +3231,14 @@
       ],
       "posted_at": "2026-11-30T09:00:25",
       "first_seen_at": "2026-11-30T21:43:35.647045",
-      "last_seen_at": "2026-12-21T21:04:22.032698"
+      "last_seen_at": "2026-12-22T20:56:55.431627"
     },
     {
       "id": 1179316,
       "title": "药化技术经理(J10816)",
       "company": "苑东生物",
       "brand": "苑东生物",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/mvt2l2myc7f1Lko8l44xUMP.png",
       "company_tags": [
         "listed"
       ],
@@ -3029,14 +3286,14 @@
       ],
       "posted_at": "2026-11-27T10:35:47",
       "first_seen_at": "2026-11-27T23:08:36.038959",
-      "last_seen_at": "2026-12-21T20:52:54.630283"
+      "last_seen_at": "2026-12-22T21:06:59.395837"
     },
     {
       "id": 1175634,
       "title": "2027届-本科-动物实验技术员-宁波安评",
       "company": "康龙化成（宁波）药物开发有限公司",
       "brand": "康龙化成药物开发",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Il6WO2zTKaf4lkRda1VxNLe.webp",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3TSwl9ByUUa3VHFjr31EYi6.png",
       "company_tags": [
         "listed"
       ],
@@ -3091,7 +3348,7 @@
       ],
       "posted_at": "2026-11-26T15:41:18",
       "first_seen_at": "2026-11-26T21:10:43.936738",
-      "last_seen_at": "2026-12-21T20:23:16.617683"
+      "last_seen_at": "2026-12-22T20:17:52.920829"
     },
     {
       "id": 1175783,
@@ -3156,7 +3413,7 @@
       ],
       "posted_at": "2026-11-26T09:57:05",
       "first_seen_at": "2026-11-26T21:31:44.759458",
-      "last_seen_at": "2026-12-21T20:52:17.529123"
+      "last_seen_at": "2026-12-22T20:46:20.965492"
     },
     {
       "id": 1173208,
@@ -3208,14 +3465,14 @@
       ],
       "posted_at": "2026-11-25T19:02:04",
       "first_seen_at": "2026-11-25T22:18:44.370645",
-      "last_seen_at": "2026-12-21T22:36:43.579681"
+      "last_seen_at": "2026-12-22T22:36:30.402590"
     },
     {
       "id": 1173376,
       "title": "核酸递送研究员（多肽方向）(J10968)",
       "company": "迈威生物",
       "brand": "迈威生物",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1ZTn4Y32q8N31IYQBn4BgXny.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -3267,14 +3524,14 @@
       ],
       "posted_at": "2026-11-25T17:03:28",
       "first_seen_at": "2026-11-25T22:52:37.405867",
-      "last_seen_at": "2026-12-21T21:58:35.524387"
+      "last_seen_at": "2026-12-22T21:59:04.337172"
     },
     {
       "id": 1172873,
       "title": "工艺制剂研究岗",
       "company": "广州白云山中一药业有限公司",
       "brand": "广州白云山中一药业",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/yHmDJ3X7SUB2kD9Zf33n7lY.png",
       "company_tags": [
         "soe"
       ],
@@ -3322,7 +3579,7 @@
       ],
       "posted_at": "2026-11-25T14:32:04",
       "first_seen_at": "2026-11-25T21:29:35.111574",
-      "last_seen_at": "2026-12-21T19:23:04.238393"
+      "last_seen_at": "2026-12-22T19:23:04.280368"
     },
     {
       "id": 1173361,
@@ -3384,14 +3641,14 @@
       ],
       "posted_at": "2026-11-25T09:40:12",
       "first_seen_at": "2026-11-25T22:51:08.300361",
-      "last_seen_at": "2026-12-21T22:25:03.523415"
+      "last_seen_at": "2026-12-22T22:24:51.277995"
     },
     {
       "id": 1169418,
       "title": "酶工程副研究员（AI辅助）(J26839)",
       "company": "华大基因",
       "brand": "华大基因",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/ZUYVP2z5dbIFvjClTFzDm.png",
       "company_tags": [
         "listed"
       ],
@@ -3441,7 +3698,7 @@
       ],
       "posted_at": "2026-11-24T13:34:44",
       "first_seen_at": "2026-11-24T22:03:54.756558",
-      "last_seen_at": "2026-12-21T21:12:29.604601"
+      "last_seen_at": "2026-12-22T21:20:29.213198"
     },
     {
       "id": 1167307,
@@ -3495,314 +3752,7 @@
       ],
       "posted_at": "2026-11-24T00:00:00",
       "first_seen_at": "2026-11-24T19:00:19.550103",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
-    },
-    {
-      "id": 1166055,
-      "title": "工业管培生（山东）",
-      "company": "九州通医药",
-      "brand": "九州通医药",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3rbjTu33kmwc1Q8rY61Oqp8R.ico",
-      "company_tags": [
-        "foreign",
-        "listed"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/jointown/141506#/job/24b4a6a3-5b51-40c8-be4f-1f77c083edf9",
-      "status": "open",
-      "cities": [],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "山东",
-          "city": ""
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "生物医药",
-      "category_l3": "药品注册",
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "制药工程",
-        "药学",
-        "药物制剂",
-        "药事管理",
-        "药物分析"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "药学、药物制剂、药物分析、药事管理、制药工程等药学相关专业；\n院校与专业：211 / 985 院校药学相关专业毕业，专业基础扎实；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "GMP、药典、质量管理体系基础知识",
-        "英语 CET-6 ≥580 分",
-        "英文质量文档读写与翻译能力",
-        "Word、Excel、PPT 等办公软件",
-        "文档编写"
-      ],
-      "posted_at": "2026-11-23T15:24:46",
-      "first_seen_at": "2026-11-23T22:01:32.155633",
-      "last_seen_at": "2026-12-21T19:47:47.997709"
-    },
-    {
-      "id": 1166056,
-      "title": "工业管培生（山东）",
-      "company": "九州通医药",
-      "brand": "九州通医药",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3rbjTu33kmwc1Q8rY61Oqp8R.ico",
-      "company_tags": [
-        "foreign",
-        "listed"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/jointown/141506#/job/49108bb6-1a63-412a-916e-0e8bd8960f38",
-      "status": "open",
-      "cities": [],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "山东",
-          "city": ""
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "生物医药",
-      "category_l3": "制剂研发",
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "化学工程与工艺",
-        "制药工程",
-        "药学",
-        "药物制剂"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "药物制剂、药学、制药工程、化学工程与工艺等相关专业；掌握处方设计、辅料特性、制剂单元操作及药物分析基础理论；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "处方设计",
-        "辅料特性",
-        "制剂单元操作",
-        "药物分析基础理论",
-        "药物研发或药品生产 GMP 基本要求",
-        "基础中英文文献阅读能力",
-        "动手实操能力",
-        "实验安全意识",
-        "Office"
-      ],
-      "posted_at": "2026-11-23T15:07:03",
-      "first_seen_at": "2026-11-23T22:01:32.155633",
-      "last_seen_at": "2026-12-21T19:47:47.997709"
-    },
-    {
-      "id": 1166057,
-      "title": "工业管培生（北京）",
-      "company": "九州通医药",
-      "brand": "九州通医药",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3rbjTu33kmwc1Q8rY61Oqp8R.ico",
-      "company_tags": [
-        "foreign",
-        "listed"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/jointown/141506#/job/e07be385-bd61-4ac8-84f4-22d92d42935d",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "生物医药",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "制药工程",
-        "药学",
-        "药物制剂",
-        "药事管理",
-        "药物分析"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "药学、药物制剂、药物分析、药事管理、制药工程等药学相关专业；\n院校与专业：211 / 985 院校药学相关专业毕业，专业基础扎实",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Word、Excel、PPT 等办公软件",
-        "英语 CET-6",
-        "英文质量文档读写与翻译能力",
-        "GMP、药典、质量管理体系基础知识",
-        "英文质量 / 认证法规阅读",
-        "文档编写"
-      ],
-      "posted_at": "2026-11-23T15:06:16",
-      "first_seen_at": "2026-11-23T22:01:32.155633",
-      "last_seen_at": "2026-12-21T19:47:47.997709"
-    },
-    {
-      "id": 1166435,
-      "title": "2027届-研究员III-CMC(J10527)",
-      "company": "科济药业",
-      "brand": "科济药业",
-      "company_logo_url": null,
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://carsgen.zhiye.com/zpdetail/271000830",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "生物医药",
-      "category_l3": "医药研发",
-      "education_min": "phd",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "制药工程",
-        "生物工程",
-        "生物医药数据科学"
-      ],
-      "graduation_requirement": "2027届-研究员III-CMC(J10527)",
-      "major_requirement": "博士学位，免疫学、细胞生物学、制药工程、生物工程等生物医药相关专业；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "细胞培养经验",
-        "流式细胞分析",
-        "qPCR",
-        "Western",
-        "CAR T细胞制备工艺",
-        "细胞基因敲入与敲除技术",
-        "质粒载体构建、发酵、纯化等工艺开发流程",
-        "各类数据分析软件",
-        "office办公软件",
-        "英语听说读写能力"
-      ],
-      "posted_at": "2026-11-23T00:00:00",
-      "first_seen_at": "2026-11-23T23:16:54.248843",
-      "last_seen_at": "2026-12-21T19:59:42.228098"
-    },
-    {
-      "id": 1166341,
-      "title": "科伦博泰-抗体评价助理科学家/科学家(J12791)",
-      "company": "科伦博泰",
-      "brand": "科伦博泰",
-      "company_logo_url": null,
-      "company_tags": [
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://kelunbotai.zhiye.com/zpdetail/230870197",
-      "status": "open",
-      "cities": [
-        "成都"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "四川",
-          "city": "成都"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "生物医药",
-      "category_l3": "药理毒理研究员",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [],
-      "graduation_requirement": "应届硕士、博士；",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "抗体/大分子开发及评价方法",
-        "文献调研",
-        "trouble shooting",
-        "英语读写能力"
-      ],
-      "posted_at": "2026-11-23T00:00:00",
-      "first_seen_at": "2026-11-23T22:55:35.105292",
-      "last_seen_at": "2026-12-21T19:28:23.039231"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     }
   ]
 }
