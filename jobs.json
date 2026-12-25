@@ -1,7 +1,68 @@
 {
-  "updated": "2026-12-24",
-  "from": "2026-11-25",
+  "updated": "2026-12-25",
+  "from": "2026-11-26",
   "jobs": [
+    {
+      "id": 1224654,
+      "title": "现代生物研究院 助理",
+      "company": "南京北斗人力资源管理有限公司",
+      "brand": "南京北斗人力资源管理",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://rczp.nju.edu.cn/glgwjqt/sybzry/bwry/20261224/i434346.html",
+      "status": "open",
+      "cities": [
+        "南京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "南京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "生物学研究人员",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [
+        "理学",
+        "基础医学",
+        "生物医学"
+      ],
+      "graduation_requirement": "本岗位仅面向2026年应届毕业生。",
+      "major_requirement": "生物学、细胞生物学、生物医学、基础医学等相关专业，具备扎实的分子生物学、细胞生物学实验基础，熟练掌握分子实验、细胞培养、荧光显微成像、分子克隆等常规科研技能，能够独立开展课题组基础科研实验与数据分析工作；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2026
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "分子生物学、细胞生物学实验基础",
+        "分子实验",
+        "细胞培养",
+        "荧光显微成像",
+        "分子克隆",
+        "数据分析",
+        "文献阅读与总结能力"
+      ],
+      "posted_at": "2026-12-23T18:14:05",
+      "first_seen_at": "2026-12-24T20:50:53.912443",
+      "last_seen_at": "2026-12-24T20:52:22.378092"
+    },
     {
       "id": 1221407,
       "title": "创新药药化研究(J13347)",
@@ -63,7 +124,7 @@
       ],
       "posted_at": "2026-12-22T17:00:07.690850",
       "first_seen_at": "2026-12-22T22:18:37.689719",
-      "last_seen_at": "2026-12-23T22:19:39.451931"
+      "last_seen_at": "2026-12-24T22:20:38.972814"
     },
     {
       "id": 1221350,
@@ -130,7 +191,7 @@
       ],
       "posted_at": "2026-12-22T17:00:07.690850",
       "first_seen_at": "2026-12-22T22:00:31.361344",
-      "last_seen_at": "2026-12-23T22:01:44.060513"
+      "last_seen_at": "2026-12-24T22:02:31.801185"
     },
     {
       "id": 1221400,
@@ -196,7 +257,7 @@
       ],
       "posted_at": "2026-12-22T09:46:59",
       "first_seen_at": "2026-12-22T22:14:29.431630",
-      "last_seen_at": "2026-12-23T22:16:37.767947"
+      "last_seen_at": "2026-12-24T22:18:22.831675"
     },
     {
       "id": 1220226,
@@ -259,7 +320,7 @@
       ],
       "posted_at": "2026-12-22T07:27:13",
       "first_seen_at": "2026-12-22T19:36:51.388269",
-      "last_seen_at": "2026-12-23T19:36:48.485661"
+      "last_seen_at": "2026-12-24T19:36:52.086391"
     },
     {
       "id": 1216702,
@@ -322,7 +383,7 @@
       ],
       "posted_at": "2026-12-18T12:08:37",
       "first_seen_at": "2026-12-18T22:06:20.615833",
-      "last_seen_at": "2026-12-23T22:06:22.894945"
+      "last_seen_at": "2026-12-24T22:08:44.746250"
     },
     {
       "id": 1215495,
@@ -379,7 +440,7 @@
       ],
       "posted_at": "2026-12-18T08:19:25",
       "first_seen_at": "2026-12-18T19:24:40.495434",
-      "last_seen_at": "2026-12-23T19:25:28.152270"
+      "last_seen_at": "2026-12-24T19:27:25.813504"
     },
     {
       "id": 1215412,
@@ -436,7 +497,7 @@
       ],
       "posted_at": "2026-12-18T08:19:25",
       "first_seen_at": "2026-12-18T19:22:16.118167",
-      "last_seen_at": "2026-12-23T19:22:25.921706"
+      "last_seen_at": "2026-12-24T19:24:10.566799"
     },
     {
       "id": 1216703,
@@ -498,7 +559,7 @@
       ],
       "posted_at": "2026-12-18T06:28:00",
       "first_seen_at": "2026-12-18T22:06:20.615833",
-      "last_seen_at": "2026-12-23T22:06:22.894945"
+      "last_seen_at": "2026-12-24T22:08:44.746250"
     },
     {
       "id": 1216746,
@@ -557,7 +618,7 @@
       ],
       "posted_at": "2026-12-18T05:34:11",
       "first_seen_at": "2026-12-18T22:18:38.801441",
-      "last_seen_at": "2026-12-23T22:16:22.875208"
+      "last_seen_at": "2026-12-24T22:18:51.054858"
     },
     {
       "id": 1214911,
@@ -613,7 +674,7 @@
       ],
       "posted_at": "2026-12-17T09:25:49",
       "first_seen_at": "2026-12-17T21:56:28.550851",
-      "last_seen_at": "2026-12-23T22:08:23.293472"
+      "last_seen_at": "2026-12-24T22:11:09.870070"
     },
     {
       "id": 1213610,
@@ -674,7 +735,7 @@
       ],
       "posted_at": "2026-12-17T07:40:57",
       "first_seen_at": "2026-12-17T19:20:31.445306",
-      "last_seen_at": "2026-12-23T19:57:07.836888"
+      "last_seen_at": "2026-12-24T19:59:12.414916"
     },
     {
       "id": 1213670,
@@ -735,7 +796,7 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T19:23:27.320753",
-      "last_seen_at": "2026-12-23T19:25:28.152270"
+      "last_seen_at": "2026-12-24T19:27:25.813504"
     },
     {
       "id": 1213628,
@@ -796,7 +857,7 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T19:21:03.482179",
-      "last_seen_at": "2026-12-23T19:22:25.921706"
+      "last_seen_at": "2026-12-24T19:24:10.566799"
     },
     {
       "id": 1209522,
@@ -858,7 +919,7 @@
       ],
       "posted_at": "2026-12-15T08:35:26",
       "first_seen_at": "2026-12-15T19:41:18.145124",
-      "last_seen_at": "2026-12-23T20:01:05.236935"
+      "last_seen_at": "2026-12-24T20:03:08.657622"
     },
     {
       "id": 1209523,
@@ -918,7 +979,7 @@
       ],
       "posted_at": "2026-12-15T08:34:47",
       "first_seen_at": "2026-12-15T19:41:18.145124",
-      "last_seen_at": "2026-12-23T20:01:05.236935"
+      "last_seen_at": "2026-12-24T20:03:08.657622"
     },
     {
       "id": 1209524,
@@ -980,7 +1041,7 @@
       ],
       "posted_at": "2026-12-15T08:19:23",
       "first_seen_at": "2026-12-15T19:41:18.145124",
-      "last_seen_at": "2026-12-23T20:01:05.236935"
+      "last_seen_at": "2026-12-24T20:03:08.657622"
     },
     {
       "id": 1209528,
@@ -1041,7 +1102,7 @@
       ],
       "posted_at": "2026-12-15T07:46:56",
       "first_seen_at": "2026-12-15T19:41:18.145124",
-      "last_seen_at": "2026-12-23T20:01:05.236935"
+      "last_seen_at": "2026-12-24T20:03:08.657622"
     },
     {
       "id": 1209535,
@@ -1101,7 +1162,7 @@
       ],
       "posted_at": "2026-12-15T06:47:49",
       "first_seen_at": "2026-12-15T19:41:18.145124",
-      "last_seen_at": "2026-12-23T20:01:05.236935"
+      "last_seen_at": "2026-12-24T20:03:08.657622"
     },
     {
       "id": 1209417,
@@ -1160,7 +1221,7 @@
       ],
       "posted_at": "2026-12-15T06:19:56",
       "first_seen_at": "2026-12-15T19:31:15.092123",
-      "last_seen_at": "2026-12-23T19:27:08.101805"
+      "last_seen_at": "2026-12-24T19:29:05.607889"
     },
     {
       "id": 1209089,
@@ -1217,7 +1278,7 @@
       ],
       "posted_at": "2026-12-15T06:19:56",
       "first_seen_at": "2026-12-15T19:23:20.993314",
-      "last_seen_at": "2026-12-23T19:22:25.921706"
+      "last_seen_at": "2026-12-24T19:24:10.566799"
     },
     {
       "id": 1210256,
@@ -1288,7 +1349,7 @@
       ],
       "posted_at": "2026-12-15T06:17:29",
       "first_seen_at": "2026-12-15T20:52:22.508033",
-      "last_seen_at": "2026-12-23T20:38:22.990103"
+      "last_seen_at": "2026-12-24T20:40:23.795980"
     },
     {
       "id": 1209372,
@@ -1352,7 +1413,7 @@
       ],
       "posted_at": "2026-12-15T06:08:45",
       "first_seen_at": "2026-12-15T19:25:50.817746",
-      "last_seen_at": "2026-12-23T19:25:28.152270"
+      "last_seen_at": "2026-12-24T19:27:25.813504"
     },
     {
       "id": 1209090,
@@ -1415,7 +1476,7 @@
       ],
       "posted_at": "2026-12-15T06:08:45",
       "first_seen_at": "2026-12-15T19:23:20.993314",
-      "last_seen_at": "2026-12-23T19:22:25.921706"
+      "last_seen_at": "2026-12-24T19:24:10.566799"
     },
     {
       "id": 1209374,
@@ -1473,7 +1534,7 @@
       ],
       "posted_at": "2026-12-15T03:37:18",
       "first_seen_at": "2026-12-15T19:25:50.817746",
-      "last_seen_at": "2026-12-23T19:25:28.152270"
+      "last_seen_at": "2026-12-24T19:27:25.813504"
     },
     {
       "id": 1208445,
@@ -1541,7 +1602,7 @@
       ],
       "posted_at": "2026-12-14T02:15:11",
       "first_seen_at": "2026-12-14T22:34:20.510708",
-      "last_seen_at": "2026-12-23T22:28:24.310744"
+      "last_seen_at": "2026-12-24T22:30:22.994904"
     },
     {
       "id": 1203776,
@@ -1603,7 +1664,7 @@
       ],
       "posted_at": "2026-12-11T07:52:37",
       "first_seen_at": "2026-12-11T17:12:57.366741",
-      "last_seen_at": "2026-12-23T21:16:54.083627"
+      "last_seen_at": "2026-12-24T21:20:25.395988"
     },
     {
       "id": 1203429,
@@ -1674,7 +1735,7 @@
       ],
       "posted_at": "2026-12-11T02:39:49",
       "first_seen_at": "2026-12-11T07:25:02.182922",
-      "last_seen_at": "2026-12-23T22:16:22.875208"
+      "last_seen_at": "2026-12-24T22:18:51.054858"
     },
     {
       "id": 1205606,
@@ -1740,7 +1801,7 @@
       ],
       "posted_at": "2026-12-10T06:07:27",
       "first_seen_at": "2026-12-11T22:09:56.394031",
-      "last_seen_at": "2026-12-23T21:28:25.487524"
+      "last_seen_at": "2026-12-24T21:32:25.169146"
     },
     {
       "id": 1205607,
@@ -1808,7 +1869,7 @@
       ],
       "posted_at": "2026-12-10T05:54:09",
       "first_seen_at": "2026-12-11T22:09:56.394031",
-      "last_seen_at": "2026-12-23T21:28:25.487524"
+      "last_seen_at": "2026-12-24T21:32:25.169146"
     },
     {
       "id": 1200651,
@@ -1864,7 +1925,7 @@
       ],
       "posted_at": "2026-12-09T05:47:41",
       "first_seen_at": "2026-12-09T20:52:41.377991",
-      "last_seen_at": "2026-12-23T20:40:24.565701"
+      "last_seen_at": "2026-12-24T20:44:22.239882"
     },
     {
       "id": 1197588,
@@ -1919,7 +1980,7 @@
       ],
       "posted_at": "2026-12-08T09:01:56",
       "first_seen_at": "2026-12-08T20:07:50.971711",
-      "last_seen_at": "2026-12-23T21:28:25.487524"
+      "last_seen_at": "2026-12-24T21:32:25.169146"
     },
     {
       "id": 1200220,
@@ -1982,7 +2043,7 @@
       ],
       "posted_at": "2026-12-08T07:01:39",
       "first_seen_at": "2026-12-09T20:26:44.752324",
-      "last_seen_at": "2026-12-23T19:57:07.836888"
+      "last_seen_at": "2026-12-24T19:59:12.414916"
     },
     {
       "id": 1200221,
@@ -2047,7 +2108,7 @@
       ],
       "posted_at": "2026-12-08T06:46:51",
       "first_seen_at": "2026-12-09T20:26:44.752324",
-      "last_seen_at": "2026-12-23T19:57:07.836888"
+      "last_seen_at": "2026-12-24T19:59:12.414916"
     },
     {
       "id": 1197048,
@@ -2110,7 +2171,7 @@
       ],
       "posted_at": "2026-12-07T03:37:33",
       "first_seen_at": "2026-12-08T19:30:03.202904",
-      "last_seen_at": "2026-12-23T20:13:56.179603"
+      "last_seen_at": "2026-12-24T20:15:09.063345"
     },
     {
       "id": 1193971,
@@ -2183,7 +2244,7 @@
       ],
       "posted_at": "2026-12-05T05:46:42",
       "first_seen_at": "2026-12-05T20:49:10.585818",
-      "last_seen_at": "2026-12-23T21:28:25.487524"
+      "last_seen_at": "2026-12-24T21:32:25.169146"
     },
     {
       "id": 1194074,
@@ -2244,7 +2305,7 @@
       ],
       "posted_at": "2026-12-05T05:27:22",
       "first_seen_at": "2026-12-06T20:05:01.329837",
-      "last_seen_at": "2026-12-23T22:28:24.310744"
+      "last_seen_at": "2026-12-24T22:30:22.994904"
     },
     {
       "id": 1193208,
@@ -2304,7 +2365,7 @@
       ],
       "posted_at": "2026-12-04T02:20:27",
       "first_seen_at": "2026-12-04T20:58:45.166020",
-      "last_seen_at": "2026-12-23T20:13:56.179603"
+      "last_seen_at": "2026-12-24T20:15:09.063345"
     },
     {
       "id": 1189085,
@@ -2361,7 +2422,7 @@
       ],
       "posted_at": "2026-12-03T02:51:19",
       "first_seen_at": "2026-12-03T18:04:33.652295",
-      "last_seen_at": "2026-12-23T20:13:56.179603"
+      "last_seen_at": "2026-12-24T20:15:09.063345"
     },
     {
       "id": 1189087,
@@ -2418,7 +2479,7 @@
       ],
       "posted_at": "2026-12-03T02:49:29",
       "first_seen_at": "2026-12-03T18:04:33.652295",
-      "last_seen_at": "2026-12-23T20:13:56.179603"
+      "last_seen_at": "2026-12-24T20:15:09.063345"
     },
     {
       "id": 1189099,
@@ -2473,7 +2534,7 @@
       ],
       "posted_at": "2026-12-03T02:47:55",
       "first_seen_at": "2026-12-03T18:04:33.652295",
-      "last_seen_at": "2026-12-23T20:13:56.179603"
+      "last_seen_at": "2026-12-24T20:15:09.063345"
     },
     {
       "id": 1192782,
@@ -2531,7 +2592,7 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-04T20:27:50.424392",
-      "last_seen_at": "2026-12-23T19:36:47.192953"
+      "last_seen_at": "2026-12-24T19:08:33.164389"
     },
     {
       "id": 1188094,
@@ -2581,7 +2642,7 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1189380,
@@ -2638,7 +2699,7 @@
       ],
       "posted_at": "2026-12-02T13:31:43",
       "first_seen_at": "2026-12-03T18:13:19.735495",
-      "last_seen_at": "2026-12-23T21:28:25.487524"
+      "last_seen_at": "2026-12-24T21:32:25.169146"
     },
     {
       "id": 1198436,
@@ -2694,7 +2755,7 @@
       ],
       "posted_at": "2026-12-02T03:31:37",
       "first_seen_at": "2026-12-08T20:53:43.951231",
-      "last_seen_at": "2026-12-23T22:08:26.524194"
+      "last_seen_at": "2026-12-24T22:11:12.802478"
     },
     {
       "id": 1186292,
@@ -2754,7 +2815,7 @@
       ],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T16:42:16.351321",
-      "last_seen_at": "2026-12-23T19:27:49.359708"
+      "last_seen_at": "2026-12-24T19:29:48.126827"
     },
     {
       "id": 1185706,
@@ -2815,7 +2876,7 @@
       ],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-23T19:19:42.839832"
+      "last_seen_at": "2026-12-24T19:21:40.460756"
     },
     {
       "id": 1184511,
@@ -2876,7 +2937,7 @@
       ],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T16:10:21.984254",
-      "last_seen_at": "2026-12-23T19:07:31.330448"
+      "last_seen_at": "2026-12-24T19:09:44.062482"
     },
     {
       "id": 1193257,
@@ -2925,7 +2986,7 @@
       "skills": [],
       "posted_at": "2026-11-30T16:58:14",
       "first_seen_at": "2026-12-04T21:07:48.874994",
-      "last_seen_at": "2026-12-23T20:51:03.313981"
+      "last_seen_at": "2026-12-24T20:50:53.912443"
     },
     {
       "id": 1192786,
@@ -2983,7 +3044,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-04T20:27:50.424392",
-      "last_seen_at": "2026-12-23T19:36:47.192953"
+      "last_seen_at": "2026-12-24T19:08:33.164389"
     },
     {
       "id": 1192784,
@@ -3041,7 +3102,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-04T20:27:50.424392",
-      "last_seen_at": "2026-12-23T19:36:47.192953"
+      "last_seen_at": "2026-12-24T19:08:33.164389"
     },
     {
       "id": 1183427,
@@ -3099,7 +3160,7 @@
       ],
       "posted_at": "2026-11-30T14:02:47",
       "first_seen_at": "2026-11-30T22:08:30.558786",
-      "last_seen_at": "2026-12-23T21:14:23.318083"
+      "last_seen_at": "2026-12-24T21:16:22.752685"
     },
     {
       "id": 1183252,
@@ -3170,7 +3231,7 @@
       ],
       "posted_at": "2026-11-30T09:00:25",
       "first_seen_at": "2026-11-30T21:43:35.647045",
-      "last_seen_at": "2026-12-23T20:50:23.743256"
+      "last_seen_at": "2026-12-24T20:57:28.297995"
     },
     {
       "id": 1183251,
@@ -3233,7 +3294,7 @@
       ],
       "posted_at": "2026-11-30T09:00:25",
       "first_seen_at": "2026-11-30T21:43:35.647045",
-      "last_seen_at": "2026-12-23T20:50:23.743256"
+      "last_seen_at": "2026-12-24T20:57:28.297995"
     },
     {
       "id": 1179316,
@@ -3288,7 +3349,7 @@
       ],
       "posted_at": "2026-11-27T10:35:47",
       "first_seen_at": "2026-11-27T23:08:36.038959",
-      "last_seen_at": "2026-12-23T21:16:54.083627"
+      "last_seen_at": "2026-12-24T21:20:25.395988"
     },
     {
       "id": 1175634,
@@ -3350,7 +3411,7 @@
       ],
       "posted_at": "2026-11-26T15:41:18",
       "first_seen_at": "2026-11-26T21:10:43.936738",
-      "last_seen_at": "2026-12-23T20:13:56.179603"
+      "last_seen_at": "2026-12-24T20:15:09.063345"
     },
     {
       "id": 1175783,
@@ -3415,235 +3476,7 @@
       ],
       "posted_at": "2026-11-26T09:57:05",
       "first_seen_at": "2026-11-26T21:31:44.759458",
-      "last_seen_at": "2026-12-23T20:38:22.990103"
-    },
-    {
-      "id": 1173208,
-      "title": "分析研究员(J25398)",
-      "company": "扬子江药业集团",
-      "brand": "扬子江药业集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/19iNARjfdQBuJhwSNpMgN.png",
-      "company_tags": [],
-      "url": "https://yangzijiang.zhiye.com/campus/detail?jobAdId=bbcedecb-896d-42d9-a524-6dac58c8cffc",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "生物医药",
-      "category_l3": "药物分析",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "HPLC/UPLC、PA800 Plus、Maurice、Cary 60等仪器操作与维护",
-        "英文读写能力",
-        "文献查阅能力",
-        "办公软件"
-      ],
-      "posted_at": "2026-11-25T19:02:04",
-      "first_seen_at": "2026-11-25T22:18:44.370645",
-      "last_seen_at": "2026-12-23T22:36:49.811166"
-    },
-    {
-      "id": 1173376,
-      "title": "核酸递送研究员（多肽方向）(J10968)",
-      "company": "迈威生物",
-      "brand": "迈威生物",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1ZTn4Y32q8N31IYQBn4BgXny.png",
-      "company_tags": [
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://mabwell.zhiye.com/campus/detail?jobAdId=4e8eabe5-8a8b-4189-9dea-ed15388bf97d",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "生物医药",
-      "category_l3": "医药研发",
-      "education_min": "master",
-      "years_min": 2,
-      "years_max": 0,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "理学",
-        "生物工程",
-        "药物化学"
-      ],
-      "graduation_requirement": "2年以上多肽设计、筛选及优化相关研发经验；或具有多肽筛选、靶向肽发现、功能多肽设计及优化经验的优秀应届博士；",
-      "major_requirement": "硕士及以上学历，多肽化学、药物化学、有机化学、生物化学、分子生物学、生物工程等相关专业；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "1_3",
-      "experience_requirement": "2年以上多肽设计、筛选及优化相关研发经验；或具有多肽筛选、靶向肽发现、功能多肽设计及优化经验的优秀应届博士",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "多肽设计、筛选及优化",
-        "文献调研",
-        "专利分析",
-        "分子设计"
-      ],
-      "posted_at": "2026-11-25T17:03:28",
-      "first_seen_at": "2026-11-25T22:52:37.405867",
-      "last_seen_at": "2026-12-23T21:58:36.770836"
-    },
-    {
-      "id": 1172873,
-      "title": "工艺制剂研究岗",
-      "company": "广州白云山中一药业有限公司",
-      "brand": "广州白云山中一药业",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/yHmDJ3X7SUB2kD9Zf33n7lY.png",
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://gpc.hotjob.cn/SU6a94e5b85e09b14b274b6888/pb/posDetail.html?postId=6b0680e980d178ea73b504d0&postType=campus",
-      "status": "open",
-      "cities": [
-        "广州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "生物医药",
-      "category_l3": "制剂研发",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "药物制剂"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "制剂或制剂技术及相关专业。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "药物研发的相关药政法规和技术指导原则",
-        "药物各种剂型技术",
-        "独立开发药物制剂工艺的能力"
-      ],
-      "posted_at": "2026-11-25T14:32:04",
-      "first_seen_at": "2026-11-25T21:29:35.111574",
-      "last_seen_at": "2026-12-23T19:23:07.967012"
-    },
-    {
-      "id": 1173361,
-      "title": "抗体研发科学家",
-      "company": "优宁维",
-      "brand": "优宁维",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4wVB1F1s3Xa01T1b7F2boXKQ.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://univhr.zhiye.com/campus/detail?jobAdId=31fc2aab-1456-426d-82d8-68968a16ee41",
-      "status": "open",
-      "cities": [
-        "杭州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "生物医药",
-      "category_l3": "医药研发",
-      "education_min": "phd",
-      "years_min": 0,
-      "years_max": 3,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "生物工程",
-        "医学",
-        "药学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "免疫学、分子生物学、细胞生物学、生物工程、药学等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届博士或具备 1–3 年抗体研发工业界经验均可",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "杂交瘤",
-        "噬菌体展示",
-        "单 B 细胞测序",
-        "分子克隆",
-        "重组抗体或蛋白表达纯化",
-        "抗体表征与功能评价的主流方法",
-        "英文文献阅读",
-        "技术写作"
-      ],
-      "posted_at": "2026-11-25T09:40:12",
-      "first_seen_at": "2026-11-25T22:51:08.300361",
-      "last_seen_at": "2026-12-23T22:25:31.860633"
+      "last_seen_at": "2026-12-24T20:40:23.795980"
     }
   ]
 }
